@@ -78,6 +78,8 @@ if full_repo:
         # Compare issues vs PRs over time
         if 'issues_df' in locals() and not issues_df.empty and 'pulls_df' in locals() and not pulls_df.empty:
             from components.pulls import compare_issues_and_prs
+import utils.transport
+import utils.session
             compare_issues_and_prs(issues_df, pulls_df)
         
         progress_bar.progress(100)
